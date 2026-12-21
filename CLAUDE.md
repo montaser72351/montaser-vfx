@@ -1,12 +1,11 @@
 # For Claude — read this file only
 
-This repo is a release shelf for Montaser's VFX pack: 60 effect files in 9 sections, published as `montaser-vfx.zip` (~28 MB) under Releases (v1.0.0). The repo itself has no source code.
+This repo is Montaser's empty workspace for Claude. The VFX release that used to live here was deleted by Montaser on 2026-12-22; do not look for it.
 
-## Token-saving rules
-- Do NOT download or read the release zip unless Montaser explicitly asks. It is large and binary; reading it wastes tokens.
-- This file is the summary. Answer questions about the pack from here.
-- Only open files Montaser names in his request.
+## Rules
+- This file is the summary. Answer from here unless Montaser names another file.
+- Only open or change files Montaser names in his request.
+- Do not read other repos (montaser-warehouse holds a large encrypted page) unless Montaser explicitly asks; it wastes tokens.
 
 ## Facts
 - Owner: Montaser (montaser72351), Instagram @7m_tsr. Language: Arabic.
-- Three Taiz images in the pack are Wikimedia CC BY / CC BY-SA; keep attribution if they are used.
